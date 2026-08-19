@@ -2,11 +2,11 @@
 
 <div align="center">
 
-[![Next.js](https://img.shields.io/badge/Next.js-14.2-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-18.3-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactjs.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.6-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-[![Framer Motion](https://img.shields.io/badge/Framer_Motion-11.11-FF0055?style=for-the-badge&logo=framer&logoColor=white)](https://www.framer.com/motion/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Canvas API](https://img.shields.io/badge/Canvas_API-2D_Context-FF6F00?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
+[![Lucide](https://img.shields.io/badge/Lucide_Icons-CDN-F56565?style=for-the-badge&logo=feather&logoColor=white)](https://lucide.dev/)
 
 <br />
 
@@ -19,14 +19,14 @@
 
 </div>
 
-A premier, full-bleed interactive scrollytelling web experience built for the **Sony WH-1000XM6 Flagship Wireless Noise-Cancelling Headphones**. Featuring a 240-frame 60fps hardware-accelerated canvas engine, real-time audio waveform visualizer, responsive mobile-hardened UI, and authentic engineering specifications.
+A premier, full-bleed interactive scrollytelling web experience built for the **Sony WH-1000XM6 Flagship Wireless Noise-Cancelling Headphones**. Featuring a 240-frame 60fps hardware-accelerated canvas engine, real-time audio waveform visualizer, responsive mobile-hardened UI, and authentic engineering specifications — crafted purely with **HTML5**, **CSS3**, and **Vanilla JavaScript** with zero build step required.
 
 ---
 
 ## ✨ Key Features
 
 ### 1. 🎞️ 60fps Full-Bleed Scrollytelling Engine
-- **Deterministic Scroll Scrubbing:** Utilizes Framer Motion's `useScroll` mapped to a 240-frame sequence rendered onto an HTML5 `<canvas>`.
+- **Deterministic Scroll Scrubbing:** Hardware-accelerated 240-frame sequence rendered onto an HTML5 `<canvas>` synced directly to viewport scroll progress.
 - **Dynamic Object-Cover Scaling:** Aspect-ratio-preserving cover math (`Math.max(hRatio, vRatio)`) fills 100% of the viewport edge-to-edge with zero letterboxing or black margins.
 - **High-DPI Retina Crispness:** Multiplies canvas internal buffer dimensions by `window.devicePixelRatio` for 4K clarity.
 - **Memory-Safe Preloading & Fallback Protection:** Preloads sequence frames on mount with outwards nearest-frame fallback so the canvas never draws a black or blank frame mid-scroll.
@@ -56,77 +56,44 @@ A premier, full-bleed interactive scrollytelling web experience built for the **
 
 | Category | Technology | Purpose |
 | :--- | :--- | :--- |
-| **Framework** | **Next.js 14** (App Router) | Server-side rendering, routing, static optimization |
-| **Language** | **TypeScript 5.6** | Strict type safety, interface contracts |
-| **UI Library** | **React 18** | Component architecture & reactive hooks |
-| **Styling** | **Tailwind CSS 3.4** | Utility-first CSS, dark aesthetic, glassmorphism |
-| **Animations** | **Framer Motion 11** | Scroll-driven transforms (`useScroll`, `useTransform`) |
-| **Graphics** | **HTML5 2D Canvas API** | High-performance frame rendering, audio visualizer |
-| **Icons** | **Lucide React** | Clean, minimalist SVG icons |
-| **Effects** | **Canvas-Confetti** | Interactive confetti particle simulations |
-| **Post-Processing** | **PostCSS & Autoprefixer** | Vendor prefixing & modern CSS pipeline |
+| **Markup** | **HTML5** | Semantic structure, SEO meta tags, OpenGraph data |
+| **Styling** | **Vanilla CSS3** | Custom properties, dark Apple/Sony palette, glassmorphism, responsive grid |
+| **Logic & Scripting** | **JavaScript (ES6+)** | Frame interpolation, scroll tracking, wave oscilloscope, modal logic |
+| **Graphics** | **HTML5 2D Canvas API** | High-performance frame rendering, audio waveform visualizer |
+| **Icons** | **Lucide Icons** | Minimalist vector SVG icons loaded via CDN |
+| **Effects** | **Canvas-Confetti** | Interactive celebratory particle physics engine |
 
 ---
 
 ## 📂 Project Structure
 
 ```
-├── app/
-│   ├── globals.css          # Core design tokens, dark theme, custom utilities
-│   ├── layout.tsx           # SEO metadata, font loading, dark root layout
-│   └── page.tsx             # Master view orchestrating components
-├── components/
-│   ├── AncSimulator.tsx     # Interactive real-time ANC waveform sound lab
-│   ├── Footer.tsx           # Sony India corporate footer & regional links
-│   ├── Navbar.tsx           # Apple-style glassmorphic header with Easter egg
-│   ├── PreOrderModal.tsx    # Priority reservation modal (INR pricing & cities)
-│   ├── ScrollyCanvas.tsx    # Full-bleed 240-frame scrollytelling canvas engine
-│   └── TechSpecs.tsx        # Engineering specifications matrix
+├── index.html               # Main semantic HTML5 document & UI structure
+├── styles.css               # Vanilla CSS design system, dark mode & glassmorphism
+├── app.js                   # Pure JavaScript scrollytelling engine & interactive logic
 ├── public/
-│   └── sequence/            # 240 high-definition sequence frames
-├── DECISIONS.md             # Technical architecture & design rationale
-├── tailwind.config.ts       # Custom color palette & keyframe definitions
-└── tsconfig.json            # TypeScript configuration
+│   ├── FinalFrame/          # 240 high-definition sequence frames
+│   └── sequence/            # Sequence frame backup fallbacks
+└── README.md                # Project documentation
 ```
 
 ---
 
-## 🚀 Getting Started
+## 🚀 How to Run
 
-### Prerequisites
-- Node.js 18.17+ or 20.x+
-- npm, yarn, or pnpm
+### Option 1: Direct Browser (Instant)
+Double-click `index.html` or right-click `index.html` → **Open with** → Chrome / Edge / Firefox / Safari.
 
-### Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/Aman1879/SONY-Headphone.git
-   cd SONY-Headphone
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Start the local development server:**
-   ```bash
-   npm run dev
-   ```
-
-4. **Open in browser:**
-   Navigate to [http://localhost:3000](http://localhost:3000)
-
----
-
-## 📜 Build & Production
-
-To create a production-ready build:
-
+### Option 2: Local Static Server (Recommended)
+Using Python:
 ```bash
-npm run build
-npm run start
+python -m http.server 3000
+```
+Then open [http://localhost:3000](http://localhost:3000) in your browser.
+
+Using Node / npx:
+```bash
+npx serve .
 ```
 
 ---

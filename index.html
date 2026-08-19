@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sony WH-1000XM6 | Silence, Perfected</title>
+  <meta name="description" content="Flagship wireless noise cancelling headphones re-engineered for a world that never stops. Experience 8K audio precision, custom drivers, and 12-mic adaptive ANC." />
+  <meta name="keywords" content="Sony WH-1000XM6, Noise Cancelling Headphones, Wireless Audio, Sony Audio, High-Res Audio, Flagship Headphones" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Canvas Confetti -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========================================================================
+       Preloader Screen
+       ======================================================================== -->
+  <div id="preloader">
+    <div class="spinner-wrap">
+      <div class="spinner-ring"></div>
+      <i data-lucide="layers" class="spinner-icon"></i>
+    </div>
+    <div class="preloader-title">SONY WH-1000XM6</div>
+    <div class="preloader-status" id="preloader-status-text">Loading Acoustic Engine • 0%</div>
+    <div class="progress-track">
+      <div class="progress-bar" id="preloader-progress-bar"></div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       Glassmorphic Navbar
+       ======================================================================== -->
+  <header class="navbar">
+    <div class="container">
+      <!-- Brand Logo (With 5-Click Easter Egg) -->
+      <a href="#" class="nav-brand" id="nav-brand-logo" title="SONY WH-1000XM6 (Click 5 times for Easter Egg)">
+        <span class="brand-logo">SONY</span>
+        <span class="brand-tag">WH-1000XM6</span>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <ul class="nav-links">
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#engineering">Acoustics</a></li>
+        <li><a href="#anc">Adaptive ANC</a></li>
+        <li><a href="#simulator">Sound Lab</a></li>
+        <li><a href="#specs">Datasheet</a></li>
+      </ul>
+
+      <!-- Action Buttons -->
+      <div class="nav-actions">
+        <button class="btn-preorder-nav" id="btn-navbar-preorder">
+          <i data-lucide="sparkles" class="icon-inline" style="color: var(--accent-cyan);"></i>
+          <span>Pre-order XM6</span>
+        </button>
+
+        <button class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Toggle menu">
+          <i data-lucide="menu" id="menu-icon-open" class="icon-inline"></i>
+          <i data-lucide="x" id="menu-icon-close" class="icon-inline" style="display: none;"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer">
+      <a href="#overview" class="mobile-nav-link">Overview</a>
+      <a href="#engineering" class="mobile-nav-link">Acoustics</a>
+      <a href="#anc" class="mobile-nav-link">Adaptive ANC</a>
+      <a href="#simulator" class="mobile-nav-link">Sound Lab</a>
+      <a href="#specs" class="mobile-nav-link">Datasheet Specs</a>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       Scrollytelling Engine Section (500vh container)
+       ======================================================================== -->
+  <section class="scrolly-container" id="overview">
+    <div class="canvas-viewport">
+      <!-- Fullscreen High-DPI Canvas -->
+      <canvas id="scrolly-canvas"></canvas>
+
+      <!-- OVERLAY 1: Hero Intro (0% - 22%) -->
+      <div class="story-overlay overlay-hero active" id="overlay-1">
+        <div class="hero-content">
+          <div class="badge">
+            <i data-lucide="sparkles" class="icon-inline"></i>
+            <span>Flagship Wireless Headphones</span>
+          </div>
+
+          <h1 class="hero-title">Sony WH-1000XM6</h1>
+          <p class="hero-tagline text-gradient-cyan">Silence, perfected.</p>
+
+          <p class="hero-desc">
+            Engineered with custom carbon composite drivers and dual HD processors to deliver pure audio clarity and adaptive noise cancellation.
+          </p>
+
+          <div class="interactive-box">
+            <button class="btn-hero-cta" id="btn-hero-preorder">
+              <span>Pre-order XM6</span>
+              <i data-lucide="arrow-right" class="icon-inline"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="scroll-indicator">
+          <span>Scroll to Explore</span>
+          <i data-lucide="chevron-down" class="icon-inline" style="color: var(--accent-cyan);"></i>
+        </div>
+      </div>
+
+      <!-- OVERLAY 2: Acoustic Engineering (22% - 47%) -->
+      <div class="story-overlay overlay-acoustics" id="overlay-2">
+        <div class="info-card interactive-box">
+          <div class="info-card-header">
+            <i data-lucide="activity" class="icon-inline"></i>
+            <span>Acoustic Engineering</span>
+          </div>
+
+          <h2 id="engineering">Precision-Engineered Acoustic Chambers</h2>
+
+          <p>
+            Custom 30mm carbon fiber driver units featuring soft TPU edges deliver unmatched high-frequency response, deep resonance, and zero harmonic distortion.
+          </p>
+
+          <div class="mini-grid">
+            <div class="mini-card">
+              <span class="mini-label">DRIVER UNIT</span>
+              <span class="mini-val">30mm Carbon Diaphragm</span>
+            </div>
+            <div class="mini-card">
+              <span class="mini-label">AIRFLOW CONTROL</span>
+              <span class="mini-val" style="color: var(--accent-cyan);">Aero-Tuned Duct</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- OVERLAY 3: Adaptive ANC (48% - 75%) -->
+      <div class="story-overlay overlay-anc" id="overlay-3">
+        <div class="info-card interactive-box">
+          <div class="info-card-header">
+            <i data-lucide="cpu" class="icon-inline"></i>
+            <span>HD Processor QN2 & Integrated V2</span>
+          </div>
+
+          <h2 id="anc">Real-Time Adaptive ANC</h2>
+
+          <p>
+            12 multi-directional beamforming microphones capture environmental frequencies 40,000 times per second. Dual low-latency processors dynamically cancel noise across all environments.
+          </p>
+
+          <div class="feature-list">
+            <div class="feature-item">
+              <i data-lucide="mic" class="icon-inline" style="color: var(--accent-cyan);"></i>
+              <span>12 Microphones Sampling Array</span>
+            </div>
+            <div class="feature-item">
+              <i data-lucide="shield-check" class="icon-inline" style="color: var(--accent-blue);"></i>
+              <span>Auto NC Optimizer System</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- OVERLAY 4: Performance Specs & CTA (76% - 100%) -->
+      <div class="story-overlay overlay-specs" id="overlay-4">
+        <div class="specs-card interactive-box">
+          <h2 class="hero-title" style="font-size: clamp(1.6rem, 3vw, 2.5rem); margin: 0;">
+            Authentic Engineering. <br />
+            <span class="text-gradient-cyan">Unrivaled Performance.</span>
+          </h2>
+
+          <div class="specs-stat-row">
+            <div class="stat-box">
+              <i data-lucide="battery" class="icon-inline" style="color: var(--accent-cyan);"></i>
+              <span class="stat-val">40 Hours</span>
+              <span class="stat-lbl">Battery Life</span>
+            </div>
+            <div class="stat-box">
+              <i data-lucide="zap" class="icon-inline" style="color: var(--accent-blue);"></i>
+              <span class="stat-val">248g</span>
+              <span class="stat-lbl">Chassis Weight</span>
+            </div>
+            <div class="stat-box">
+              <i data-lucide="volume-2" class="icon-inline" style="color: var(--accent-cyan);"></i>
+              <span class="stat-val">LDAC 990k</span>
+              <span class="stat-lbl">Hi-Res Audio</span>
+            </div>
+          </div>
+
+          <p class="hero-desc" style="font-size: 0.85rem; margin: 0;">
+            Sony WH-1000XM6. Precision crafted for audiophiles and professionals demanding absolute focus.
+          </p>
+
+          <div class="specs-actions">
+            <button class="btn-hero-cta" id="btn-specs-preorder" style="margin-top: 0;">
+              <i data-lucide="sparkles" class="icon-inline"></i>
+              <span>Pre-order XM6</span>
+            </button>
+            <a href="#specs" class="btn-secondary">
+              <span>Full Technical Datasheet</span>
+              <i data-lucide="arrow-right" class="icon-inline"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       Adaptive ANC Visualizer & Interactive Sound Lab
+       ======================================================================== -->
+  <section class="section-py" id="simulator">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">
+          <i data-lucide="radio" class="icon-inline"></i>
+          <span>Interactive Sound Lab</span>
+        </div>
+        <h2 class="section-title">
+          Hear the power of <br />
+          <span class="text-gradient-cyan">QN2 Noise Cancellation</span>
+        </h2>
+        <p class="section-subtitle">
+          Compare live ambient noise suppression in real-time. Toggle ANC to experience how 12 micro-sensors eliminate background distraction.
+        </p>
+      </div>
+
+      <!-- Simulator Glass Box -->
+      <div class="glass-panel simulator-box">
+        <!-- Top Controls: Environments & ANC Switch -->
+        <div class="sim-controls">
+          <div class="env-tabs" id="env-tabs-list">
+            <button class="btn-env active" data-env="airplane" data-db="85 dB" data-desc="Low-frequency turbine hum & continuous cabin roar.">
+              <span>Jet Engine Cabin</span>
+              <span class="env-db">85 dB</span>
+            </button>
+            <button class="btn-env" data-env="subway" data-db="92 dB" data-desc="High-decibel rail friction & sudden mechanical noise.">
+              <span>City Subway</span>
+              <span class="env-db">92 dB</span>
+            </button>
+            <button class="btn-env" data-env="office" data-db="68 dB" data-desc="Chatter, keyboard clicks & air conditioning.">
+              <span>Open Office</span>
+              <span class="env-db">68 dB</span>
+            </button>
+          </div>
+
+          <div class="anc-toggle-wrap">
+            <span class="toggle-label">Noise Cancellation:</span>
+            <button class="toggle-switch on" id="btn-anc-toggle" aria-label="Toggle ANC">
+              <span class="toggle-slider">
+                <i data-lucide="shield-check" class="icon-inline" id="toggle-icon-on"></i>
+                <i data-lucide="volume-x" class="icon-inline" id="toggle-icon-off" style="display: none;"></i>
+              </span>
+              <span class="toggle-text">
+                <span>OFF</span>
+                <span>ON</span>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Oscilloscope Waveform Canvas -->
+        <div class="wave-canvas-wrapper">
+          <canvas id="anc-canvas"></canvas>
+
+          <div class="canvas-status-badge">
+            <span class="pulse-dot" id="anc-pulse-dot"></span>
+            <span id="anc-status-label">ANC ACTIVE • 99.6% Noise Blocked</span>
+          </div>
+
+          <button class="canvas-play-btn" id="btn-wave-playpause" aria-label="Pause oscilloscope">
+            <i data-lucide="pause" id="icon-wave-pause" class="icon-inline"></i>
+            <i data-lucide="play" id="icon-wave-play" class="icon-inline" style="display: none;"></i>
+          </button>
+        </div>
+
+        <!-- Metrics Grid -->
+        <div class="sim-metrics-grid">
+          <div class="metric-card">
+            <span class="metric-lbl">SUPPRESSION LEVEL</span>
+            <span class="metric-val" id="metric-db-val">-38 dB</span>
+            <span class="metric-desc">Low-frequency acoustic isolation</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-lbl">SAMPLING RATE</span>
+            <span class="metric-val" style="color: #ffffff;">40,000 Hz</span>
+            <span class="metric-desc">Real-time neural feedback</span>
+          </div>
+          <div class="metric-card">
+            <span class="metric-lbl">AUDIO PASS-THROUGH</span>
+            <span class="metric-val" style="color: #ffffff;">Vocal Focus Mode</span>
+            <span class="metric-desc">Beamforming voice isolation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       Engineering Datasheet & Technical Specifications Matrix
+       ======================================================================== -->
+  <section class="section-py" id="specs">
+    <div class="container">
+      <div class="section-header">
+        <div class="badge">
+          <i data-lucide="sliders-horizontal" class="icon-inline"></i>
+          <span>Engineering Datasheet</span>
+        </div>
+        <h2 class="section-title">Technical Specifications</h2>
+        <p class="section-subtitle">
+          Every millimeter of the WH-1000XM6 is engineered for unmatched acoustic perfection and all-day ergonomic balance.
+        </p>
+      </div>
+
+      <!-- Spec Category Switcher -->
+      <div class="tabs-pill-wrap">
+        <div class="tabs-pill" id="spec-tabs-list">
+          <button class="tab-btn active" data-cat="audio">
+            <i data-lucide="headphones" class="icon-inline"></i>
+            <span>Audio Engine</span>
+          </button>
+          <button class="tab-btn" data-cat="anc">
+            <i data-lucide="cpu" class="icon-inline"></i>
+            <span>ANC & Processing</span>
+          </button>
+          <button class="tab-btn" data-cat="battery">
+            <i data-lucide="battery" class="icon-inline"></i>
+            <span>Battery & Charging</span>
+          </button>
+          <button class="tab-btn" data-cat="connectivity">
+            <i data-lucide="wifi" class="icon-inline"></i>
+            <span>Connectivity</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Spec Cards Grid -->
+      <div class="specs-grid" id="specs-cards-grid">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+
+      <!-- Highlight Banner -->
+      <div class="specs-highlight-banner">
+        <div class="banner-left">
+          <div class="banner-icon-wrap">
+            <i data-lucide="zap" class="icon-inline" style="width: 24px; height: 24px;"></i>
+          </div>
+          <div>
+            <h4 style="font-size: 1.15rem; font-weight: 700; color: #ffffff;">Ultra-light 245g Design</h4>
+            <p style="font-size: 0.8rem; color: var(--text-secondary);">Soft-fit synthetic leather ear cushions with zero pressure points.</p>
+          </div>
+        </div>
+        <div class="banner-badges">
+          <span>Made in Japan</span>
+          <span>Eco Packaging</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       Pre-Order Reservation Modal
+       ======================================================================== -->
+  <div class="modal-overlay" id="preorder-modal">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">
+        <i data-lucide="x" class="icon-inline"></i>
+      </button>
+
+      <!-- Reservation Form View -->
+      <div id="modal-form-view" style="display: flex; flex-direction: column; gap: 1.5rem;">
+        <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+          <div class="badge" style="align-self: flex-start;">
+            <i data-lucide="sparkles" class="icon-inline"></i>
+            <span>Sony India Priority Pre-Order Reservation</span>
+          </div>
+          <h3 style="font-size: 1.75rem; font-weight: 800; color: #ffffff;">Reserve Sony WH-1000XM6</h3>
+          <p style="font-size: 0.85rem; color: var(--text-secondary);">
+            Be among the first in India to experience next-generation flagship noise cancellation. Includes complimentary express courier dispatch across all Indian PIN codes.
+          </p>
+        </div>
+
+        <!-- Color Finish Selection -->
+        <div style="display: flex; flex-direction: column; gap: 0.5rem;">
+          <span class="form-label">
+            Select Finish: <strong id="selected-color-label" style="color: #ffffff; margin-left: 4px;">Matte Black</strong>
+          </span>
+          <div class="color-options-grid">
+            <div class="color-option-card selected" data-color-id="black" data-color-name="Matte Black" data-color-hex="#18181b">
+              <span class="color-circle" style="background-color: #18181b;"></span>
+              <span style="font-size: 0.75rem; font-weight: 600; color: #ffffff;">Matte Black</span>
+              <span style="font-size: 0.65rem; color: var(--text-muted);">Signature Flagship</span>
+            </div>
+            <div class="color-option-card" data-color-id="silver" data-color-name="Platinum Silver" data-color-hex="#e4e4e7">
+              <span class="color-circle" style="background-color: #e4e4e7;"></span>
+              <span style="font-size: 0.75rem; font-weight: 600; color: #ffffff;">Platinum Silver</span>
+              <span style="font-size: 0.65rem; color: var(--text-muted);">Limited Edition</span>
+            </div>
+            <div class="color-option-card" data-color-id="navy" data-color-name="Midnight Navy" data-color-hex="#1e293b">
+              <span class="color-circle" style="background-color: #1e293b;"></span>
+              <span style="font-size: 0.75rem; font-weight: 600; color: #ffffff;">Midnight Navy</span>
+              <span style="font-size: 0.65rem; color: var(--text-muted);">Studio Special</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Region & Pin Code -->
+        <div class="form-group-grid">
+          <div class="form-field">
+            <label class="form-label" for="city-select">
+              <i data-lucide="map-pin" class="icon-inline" style="color: var(--accent-cyan);"></i>
+              <span>Delivery Region (India)</span>
+            </label>
+            <select id="city-select" class="form-select">
+              <option value="New Delhi / NCR">New Delhi / NCR</option>
+              <option value="Mumbai, Maharashtra">Mumbai, Maharashtra</option>
+              <option value="Bengaluru, Karnataka">Bengaluru, Karnataka</option>
+              <option value="Hyderabad, Telangana">Hyderabad, Telangana</option>
+              <option value="Chennai, Tamil Nadu">Chennai, Tamil Nadu</option>
+              <option value="Kolkata, West Bengal">Kolkata, West Bengal</option>
+              <option value="Pune, Maharashtra">Pune, Maharashtra</option>
+              <option value="Ahmedabad, Gujarat">Ahmedabad, Gujarat</option>
+              <option value="Jaipur, Rajasthan">Jaipur, Rajasthan</option>
+              <option value="Other Location in India">Other Location in India</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="pincode-input">Delivery PIN Code</label>
+            <input type="text" id="pincode-input" class="form-input" maxlength="6" placeholder="e.g. 110001 / 400001" style="font-family: var(--font-mono);" />
+          </div>
+        </div>
+
+        <!-- Laser Engraving -->
+        <div class="form-field">
+          <div style="display: flex; justify-content: space-between; align-items: center;">
+            <label class="form-label" for="engraving-input">Free Laser Engraving (Optional)</label>
+            <span style="font-size: 0.65rem; font-family: var(--font-mono); color: var(--accent-cyan);">Complimentary</span>
+          </div>
+          <input type="text" id="engraving-input" class="form-input" maxlength="18" placeholder="e.g. AARAV • STUDIO 01" />
+        </div>
+
+        <!-- Perks Row -->
+        <div class="perks-row">
+          <div class="perk-item">
+            <i data-lucide="truck" class="icon-inline" style="color: var(--accent-cyan);"></i>
+            <span>Free Express Delivery</span>
+          </div>
+          <div class="perk-item">
+            <i data-lucide="rotate-ccw" class="icon-inline" style="color: var(--accent-blue);"></i>
+            <span>30-Day Free Trial</span>
+          </div>
+          <div class="perk-item">
+            <i data-lucide="shield-check" class="icon-inline" style="color: #10b981;"></i>
+            <span>2-Year Warranty</span>
+          </div>
+        </div>
+
+        <!-- Modal Footer: Price & Submit -->
+        <form id="preorder-form" class="modal-footer">
+          <div class="price-display">
+            <span class="price-sub">SPECIAL INTRODUCTORY PRICE (INCL. GST)</span>
+            <div>
+              <span class="price-main">₹34,990</span>
+              <span class="price-old">₹39,990</span>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-hero-cta" style="margin-top: 0;">
+            <i data-lucide="check" class="icon-inline"></i>
+            <span>Confirm India Reservation</span>
+          </button>
+        </form>
+      </div>
+
+      <!-- Confirmation View -->
+      <div id="modal-confirm-view" class="confirmation-view">
+        <div class="confirm-icon-circle">
+          <i data-lucide="check" class="icon-inline" style="width: 36px; height: 36px;"></i>
+        </div>
+
+        <h3 style="font-size: 1.75rem; font-weight: 800; color: #ffffff;">Reservation Confirmed!</h3>
+
+        <p id="confirm-summary-text" style="font-size: 0.9rem; color: var(--text-secondary); max-width: 480px; line-height: 1.6;">
+          Your Sony WH-1000XM6 in <strong id="confirm-color-text" style="color: #ffffff;">Matte Black</strong> has been successfully reserved. Priority dispatch tracking will be shared via email and SMS.
+        </p>
+
+        <div style="padding: 0.6rem 1.25rem; border-radius: 0.85rem; background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border-subtle); font-size: 0.75rem; font-family: var(--font-mono);">
+          Total Amount: <strong style="color: #ffffff;">₹34,990</strong> (Payment on delivery / Zero-Cost EMI)
+        </div>
+
+        <div id="confirm-engraving-badge" style="display: none; padding: 0.5rem 1rem; border-radius: 0.75rem; background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border-subtle); font-size: 0.75rem; font-family: var(--font-mono); color: var(--accent-cyan);">
+          <!-- Dynamic Engraving Tag -->
+        </div>
+
+        <button class="btn-secondary" id="modal-confirm-close-btn" style="padding: 0.75rem 2rem;">
+          <span>Close Window</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       Sony Corporate Footer
+       ======================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.5rem;">
+            <span style="font-size: 1.5rem; font-weight: 800; color: #ffffff; letter-spacing: -0.02em;">SONY</span>
+            <span class="brand-tag">AUDIO DIVISION</span>
+          </div>
+          <p style="font-size: 0.75rem; color: var(--text-muted); max-width: 400px;">
+            Sony India Pvt. Ltd. © 2026. All rights reserved. Registered trademark of Sony Group Corporation.
+          </p>
+        </div>
+
+        <button class="btn-secondary" id="btn-back-to-top">
+          <span>Back to Top</span>
+          <i data-lucide="arrow-up" class="icon-inline" style="color: var(--accent-cyan);"></i>
+        </button>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h5>Product</h5>
+          <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#engineering">Architecture</a></li>
+            <li><a href="#anc">Noise Cancelling</a></li>
+            <li><a href="#simulator">Interactive Demo</a></li>
+            <li><a href="#specs">Technical Specs</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Support</h5>
+          <ul>
+            <li><a href="#">Product Manuals</a></li>
+            <li><a href="#">Firmware Updates</a></li>
+            <li><a href="#">Warranty & Service</a></li>
+            <li><a href="#">Headphones Connect App</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Corporate</h5>
+          <ul>
+            <li><a href="#">Sony Design Philosophy</a></li>
+            <li><a href="#">Environmental Road to Zero</a></li>
+            <li><a href="#">Press Releases</a></li>
+            <li><a href="#">Investor Relations</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Region</h5>
+          <div class="region-box">
+            <i data-lucide="globe" class="icon-inline" style="color: var(--accent-cyan);"></i>
+            <span>India / English (INR)</span>
+          </div>
+          <p style="font-size: 0.7rem; color: var(--text-muted); line-height: 1.5;">
+            Sony India Pvt. Ltd. • Official Warranty & Free All-India Express Shipping.
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript App -->
+  <script src="app.js"></script>
+</body>
+</html>
