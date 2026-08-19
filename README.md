@@ -11,8 +11,9 @@
 <br />
 
 ### 🌐 Live Deployment
-**[🔗 Live Demo Website ↗](https://)**
-*(Add your deployed Vercel / Netlify URL above)*
+**[🔗 Experience Sony WH-1000XM6 Live ↗](https://sony-headphone-iota.vercel.app/)**
+
+[![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://sony-headphone-iota.vercel.app/)
 
 ---
 
